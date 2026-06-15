@@ -22,18 +22,21 @@ BusHub is a **Flutter-based mobile application** designed for bus booking and tr
 
 > Add your app screenshots inside `assets/screenshots/`
  Home Screen
-![Home]
-<img width="720" height="1423" alt="WhatsApp Image 2026-06-15 at 9 18 13 PM (2)" src="https://github.com/user-attachments/assets/6b20e3d8-4684-4443-a103-93921ba46c9f" />
-
 
 ### Login Screen
 ![Login]
-<img width="720" height="1612" alt="WhatsApp Image 2026-06-15 at 9 15 59 PM (1)" src="https://github.com/user-attachments/assets/c8a60b46-039e-41e2-a6c7-e14c25ff22ad" />
+<img width="720" height="1612" alt="WhatsApp Image 2026-06-15 at 9 15 59 PM (1)" src="https://github.com/user-attachments/assets/ceabdf3f-0d9d-41d6-8605-a057c3c49b0e" />
 
+<img width="720" height="1612" alt="WhatsApp Image 2026-06-15 at 9 15 59 PM" src="https://github.com/user-attachments/assets/87e89ca5-0cc9-470d-ad2c-5d79c5553648" />
 
 ### Dashboard
 ![Dashboard]
-<img width="720" height="1440" alt="WhatsApp Image 2026-06-15 at 9 18 13 PM" src="https://github.com/user-attachments/assets/1b1a346a-0987-4d7d-8a01-e27258ebd4e1" />
+<img width="720" height="1423" alt="WhatsApp Image 2026-06-15 at 9 18 13 PM (2)" src="https://github.com/user-attachments/assets/8363a06c-cf84-4f49-83da-45add8e258dc" />
+<img width="720" height="1429" alt="WhatsApp Image 2026-06-15 at 9 18 13 PM (1)" src="https://github.com/user-attachments/assets/e8f096e2-ecae-46fc-a47d-268d5e910351" />
+<img width="720" height="1440" alt="WhatsApp Image 2026-06-15 at 9 18 13 PM" src="https://github.com/user-attachments/assets/e5b73317-3759-43b6-9b16-11112edf78d7" />
+<img width="720" height="1512" alt="WhatsApp Image 2026-06-15 at 9 15 59 PM (2)" src="https://github.com/user-attachments/assets/6b31586b-a1d8-4a81-8923-34d4897e3bdd" />
+
+
 
  📦 Installation
 
