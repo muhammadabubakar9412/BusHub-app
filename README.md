@@ -20,8 +20,6 @@ BusHub is a **Flutter-based mobile application** designed for bus booking and tr
 * Firebase (if used in project)
  📸 Screenshots
 
-> Add your app screenshots inside `assets/screenshots/`
- Home Screen
 
 ### Login Screen
 ![Login]
