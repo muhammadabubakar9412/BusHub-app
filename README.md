@@ -17,7 +17,7 @@ BusHub is a **Flutter-based mobile application** designed for bus booking and tr
 * Flutter (Dart)
 * Android & iOS Support
 * Mapbox Integration (for location services)
-* Firebase (if used in project)
+* Firebase 
  📸 Screenshots
 
 
